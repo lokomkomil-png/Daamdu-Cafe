@@ -1,1 +1,67 @@
+@import url('https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700;800&display=swap');
 
+:root {
+  --green: #183326;
+  --green-light: #294b38;
+  --gold: #d6ad60;
+  --cream: #faf8f2;
+  --muted: #777d76;
+}
+* { box-sizing: border-box; }
+html { scroll-behavior: smooth; }
+body { margin: 0; font-family: 'Montserrat', sans-serif; color: #26352b; background: var(--cream); }
+.navbar { background: var(--green); padding: 16px 0; }
+.navbar-brand { color: #fff; font-size: 26px; font-weight: 800; letter-spacing: 2px; }
+.navbar-brand span, .footer h3 span { color: var(--gold); }
+.nav-link { color: #f5f3ec !important; margin: 0 7px; font-size: 14px; }
+.nav-link:hover, .nav-link.active { color: var(--gold) !important; }
+.btn-gold { background: var(--gold); color: var(--green); border: 0; border-radius: 4px; padding: 11px 23px; font-weight: 700; }
+.btn-gold:hover { background: #e8c77e; color: var(--green); }
+.btn-green { background: var(--green); color: #fff; border: 0; border-radius: 4px; padding: 12px 25px; font-weight: 600; }
+.btn-green:hover { background: var(--green-light); color: #fff; }
+.hero { min-height: 690px; display: flex; align-items: center; position: relative; color: white; padding: 100px 0 65px; background: url('https://images.unsplash.com/photo-1517248135467-4c7edcad34c4?auto=format&fit=crop&w=1800&q=90') center/cover no-repeat; }
+.hero-shade { position: absolute; inset: 0; background: linear-gradient(90deg, rgba(9,25,16,.94), rgba(9,25,16,.38)); }
+.hero-content { position: relative; z-index: 1; }
+.eyebrow { color: var(--gold); font-size: 12px; font-weight: 700; letter-spacing: 3px; }
+.eyebrow.dark { color: #a77e35; }
+.hero h1 { font-size: clamp(38px, 6vw, 70px); line-height: 1.16; font-weight: 800; margin: 22px 0; }
+.hero h1 span { color: var(--gold); }
+.hero-content > p { max-width: 540px; color: #e5e8e3; line-height: 1.9; }
+.hero-facts { display: flex; flex-wrap: wrap; gap: 48px; margin-top: 58px; }
+.hero-facts div { display: flex; flex-direction: column; gap: 5px; }
+.hero-facts strong { color: var(--gold); font-size: 24px; }
+.hero-facts small { color: #e1e1e1; }
+.section-space { padding: 88px 0; }
+.feature-image { width: 100%; height: 420px; object-fit: cover; border-radius: 12px; }
+h1, h2 { font-weight: 800; line-height: 1.2; margin: 18px 0; }
+h2 { font-size: clamp(30px, 4vw, 40px); }
+.muted-copy, .section-heading > p { color: var(--muted); line-height: 1.9; }
+.soft-section { background: #f0eee6; }
+.section-heading { margin-bottom: 42px; }
+.food-card { height: 100%; overflow: hidden; background: #fff; border-radius: 12px; box-shadow: 0 7px 26px rgba(22,40,28,.07); transition: transform .25s, box-shadow .25s; }
+.food-card:hover { transform: translateY(-6px); box-shadow: 0 13px 32px rgba(22,40,28,.13); }
+.food-card img { width: 100%; height: 225px; object-fit: cover; }
+.food-body { padding: 23px; }
+.food-body h3, .value-card h3 { font-size: 19px; font-weight: 700; }
+.food-body p, .value-card p { color: var(--muted); font-size: 14px; line-height: 1.8; }
+.food-meta { display: flex; justify-content: space-between; align-items: center; }
+.food-meta strong { color: #a77e35; font-size: 19px; }
+.food-meta a { color: var(--green); font-size: 13px; font-weight: 700; text-decoration: none; }
+.value-card { background: #fff; border-radius: 12px; padding: 32px 25px; height: 100%; box-shadow: 0 6px 24px rgba(22,40,28,.05); }
+.value-icon { font-size: 40px; margin-bottom: 17px; }
+.footer { background: #14271c; color: #fff; padding: 55px 0 18px; }
+.footer h3 { font-weight: 800; letter-spacing: 2px; }
+.footer h5 { color: var(--gold); margin-bottom: 17px; font-size: 16px; }
+.footer p, .footer a { color: #c4ccc5; font-size: 14px; line-height: 1.9; }
+.footer a { display: block; text-decoration: none; margin-bottom: 7px; }
+.footer a:hover { color: var(--gold); }
+.footer-bottom { border-top: 1px solid #405044; margin-top: 35px; padding-top: 18px; text-align: center; color: #aeb8af; font-size: 12px; }
+.form-control { border: 1px solid #dce1da; padding: 12px; }
+.form-control:focus { border-color: var(--gold); box-shadow: 0 0 0 .2rem rgba(214,173,96,.18); }
+@media (max-width: 767px) {
+  .hero { min-height: 650px; }
+  .hero-facts { gap: 23px; margin-top: 42px; }
+  .section-space { padding: 62px 0; }
+  .feature-image { height: 300px; }
+  .food-card img { height: 210px; }
+}
